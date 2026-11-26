@@ -1,4 +1,4 @@
-/* ammonsalter, mock 5, 7 October 2026: the first mock's look (the games' night, one colour per strand, letter tiles) on separate tabs */
+/* ammonsalter.org: the games' night palette, one colour per strand, letter tiles, on separate tabs */
 :root {
   --night: #1e1632; --deep: #140e25; --tile: #110c22; --gap: #120e1a;
   --ink: #e8e5ff; --ink-2: #c9c4f2; --muted: #a39fd0; --line: rgba(170, 190, 255, .14);
@@ -54,7 +54,7 @@ h2 { font: 600 clamp(22px, 2.4vw, 30px)/1.15 var(--display); letter-spacing: .02
 .profiles { font: 600 16px/1.8 var(--display); letter-spacing: .08em; text-transform: uppercase; }
 .profiles a { margin-right: 18px; }
 
-/* letter tiles: page titles (as the first mock's flipping headings) and the lists */
+/* letter tiles: page titles and the lists */
 .solari { background: rgba(0,0,0,.18); border-radius: 6px; padding: 18px 20px; margin: 16px 0 8px; overflow-x: auto; }
 .solari .row { display: flex; gap: 3px; white-space: nowrap; margin: 0 0 10px; font-size: 18px; }
 @media (max-width: 600px) { .solari .row { font-size: 16px; } }
@@ -88,7 +88,7 @@ h2 { font: 600 clamp(22px, 2.4vw, 30px)/1.15 var(--display); letter-spacing: .02
 .solari a.rowlink:hover .cell .half > span { color: var(--accent); }
 .boardnote { font-size: 15px; color: var(--muted); margin: 8px 0 0; }
 
-/* the list boards as lines of ordinary text: each column of a row is one wide flap (his word, 8 Oct: the letter boards were very hard to read) */
+/* the list boards as lines of ordinary text: each column of a row is one wide flap, which reads more easily than letter tiles */
 .solari.lines { padding: 12px 12px; }
 .solari.lines .row { display: flex; gap: 4px; margin: 0 0 4px; font: 400 19px/1.3 var(--body); white-space: nowrap; }
 .solari.lines .row:last-child { margin-bottom: 0; }
@@ -114,7 +114,7 @@ h2 { font: 600 clamp(22px, 2.4vw, 30px)/1.15 var(--display); letter-spacing: .02
   .solari.lines .row, .solari.lines a.rowlink { flex-wrap: wrap; white-space: normal; }
   .solari.lines .row { font-size: 17px; margin-bottom: 8px; }
   .solari.lines .seg { width: auto !important; flex: 1 1 100%; }
-  .solari.lines .seg:first-child { flex: 1 1 100%; }   /* 9 Oct: a two-word name wrapped inside a one-line flap and clipped, so the name takes its own line on a phone */
+  .solari.lines .seg:first-child { flex: 1 1 100%; }   /* a two-word name wrapped inside a one-line flap and clipped, so the name takes its own line on a phone */
   .solari.lines .seg:nth-child(2), .solari.lines .seg:nth-child(3) { flex: 1 1 40%; }
   .solari.lines .seg .size, .solari.lines .seg .half > span, .solari.lines .seg .leaf > span { white-space: normal; text-overflow: clip; }
 }
@@ -197,7 +197,7 @@ footer a { color: var(--ink-2); border-bottom-color: rgba(201,196,242,.35); }
 .ncol:hover .hd, .ncol:focus-visible .hd { background: #3384f0; }
 .ncol .dest { font-weight: 700; font-size: 19px; line-height: 1.15; }
 @media (max-width: 760px) {
-  /* 9 Oct: six boxes in one row meant scrolling sideways to find a tab on a phone; two rows of three instead, all six in view */
+  /* six boxes in one row meant scrolling sideways to find a tab on a phone; two rows of three instead, all six in view */
   .strip { grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; overflow-x: visible; }
   .ncol { height: auto; min-height: 52px; }
   .ncol .hd { padding: 7px 7px; }
@@ -205,10 +205,10 @@ footer a { color: var(--ink-2); border-bottom-color: rgba(201,196,242,.35); }
 }
 @media (max-width: 380px) { .ncol .dest { font-size: 12px; } .ncol .hd { padding: 7px 5px; } }
 
-/* 9 Oct: long page titles (COLLABORATORS) overflowed a phone screen; scale the tiles down there */
+/* long page titles (COLLABORATORS) overflowed a phone screen; scale the tiles down there */
 @media (max-width: 760px) { .solari.title .row { font-size: clamp(24px, 8vw, 44px); } }
 
-/* 9 Oct: the sound could only be switched on from the home page or the cartoon viewer, so the other five pages were silent */
+/* the sound could only be switched on from the home page or the cartoon viewer, so the other five pages were silent */
 .soundrow { margin: 0 0 10px; }
 .soundrow button { font: 600 14px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2);
   background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 999px; padding: 7px 14px; cursor: pointer; }

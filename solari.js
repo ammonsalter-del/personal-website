@@ -1,8 +1,8 @@
-/* ammonsalter mock v2, 7 October 2026. Two things:
+/* The boards of ammonsalter.org. Two things:
    1. Letter boards (.solari): each row is a set of character cells that flip from blank to the text, as a station board spells
       a destination. Markup: <div class="solari"><div class="row" data-cells="4,32,26"><span>2017</span><span>...</span></div></div>
    2. The picture board on the home page (#wall): the picture-tile engine from The Slingshot's website reel
-      (SOLARI LOGO 04-10/src/website-board.src.html, 5 Oct 2026) with the frames changed. No rocket, no logo film.
+      with the frames changed. No rocket, no logo film.
    Sound: "pragotron_split-flap-display.wav" by matucha, https://freesound.org/s/174056/, CC BY-NC 4.0 (sounds.js). Off until switched on. */
 (function () {
   'use strict';
@@ -70,9 +70,9 @@
     return ALPHA.indexOf(ch) >= 0 ? ch : ' ';
   }
   // Two kinds of board. Page titles (.title) and the small year tiles (.inline) spell their text one letter tile at a time.
-  // Every other board (.lines, added here) is lines of ordinary text: each column of a row is one wide flap that turns
+  // Every other board (.lines) is lines of ordinary text: each column of a row is one wide flap that turns
   // through a few other lines of the same column before it lands, as a station board changes a destination.
-  // (His word, 8 Oct: the letter-tile lists were very hard to read.)
+  // Lines of ordinary text read more easily than letter tiles in a long list.
   var LINE_MS = 150;
   function buildBoard(board) {
     var lines = !board.classList.contains('title') && !board.classList.contains('inline');
