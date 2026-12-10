@@ -6,7 +6,7 @@ The Bot Detective has two licences. One covers the educational content. The othe
 
 ## Educational content: CC BY-NC-SA 4.0
 
-The text, design, pictures and machine word lists of The Bot Detective are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0).
+The text, design, pictures, machine word lists and the machine ideas written for The Bot Detective are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0).
 
 Full text: `LICENSE-CONTENT-CC-BY-NC-SA-4.0.txt`
 Online: https://creativecommons.org/licenses/by-nc-sa/4.0/
@@ -35,6 +35,8 @@ Where this page and a licence text differ, the licence text applies.
 These licences apply to The Bot Detective only. They do not cover:
 
 - the human word lists from the Divergent Association Task study (Olson, Nahas, Chmoulevitch, Cropper and Webb, 2021), which remain with their authors;
+- the ideas of the people of 2023 and of GPT-4 from the Crowdless Future study (Boussioux, Lane, Zhang, Jacimovic and Lakhani, 2024), which remain with their authors;
+- the ideas contributed by players, which remain their authors'; by contributing, a player gives permission for their idea to be used in The Bot Detective;
 - the DAT scoring code, copyright 2021 Jay Olson, under its own MIT licence, whose method the game's scoring follows;
 - the GloVe word vectors (Pennington, Socher and Manning, 2014), which are in the public domain under the Public Domain Dedication and License;
 - the Sherlock Holmes lines, quoted from Arthur Conan Doyle's books, which are out of copyright;

@@ -1,4 +1,4 @@
-# Licences: the educational content (text, design, pictures, machine word lists)
+# Licences: the educational content (text, design, pictures, machine word lists and machine ideas)
 # is CC BY-NC-SA 4.0; the software (source code) is PolyForm Noncommercial 1.0.0.
 # CFF has one licence field for the whole work, so both are listed there; see LICENSING.md
 # for which covers what.
@@ -14,13 +14,17 @@ authors:
     affiliation: "Warwick Business School, University of Warwick"
     orcid: "https://orcid.org/0000-0003-2065-1268"
 abstract: >-
-  A short classroom activity in the browser. Players take the Divergent
-  Association Task, a creativity test in which they name ten words as
-  different from each other as they can, and see their score against
-  8,572 people from the published study and 800 word lists written by
-  16 AI models. They then judge ten cases, each a list of words from a
-  person or a machine, as human or bot. It runs from a single file, with
-  no install and no account.
+  A classroom activity in the browser, in two cases. In Case 1, players
+  take the Divergent Association Task, a creativity test in which they
+  name ten words as different from each other as they can, and see their
+  score against 8,572 people from the published study and 800 word lists
+  written by 16 AI models. They then judge ten cases, each a list of
+  words from a person or a machine, as human or bot. In Case 2, players
+  write a business idea for the circular economy, judge five ideas
+  written by people or by machines as human or bot, and have their own
+  idea scored by a panel of seven judges, against a pool of 683 ideas
+  from a published study and from today's AI models. It runs with no
+  install and no account.
 license:
   - CC-BY-NC-SA-4.0
   - PolyForm-Noncommercial-1.0.0
@@ -33,8 +37,8 @@ keywords:
   - human and machine creativity
   - management education
   - classroom activity
-version: "1.0.0"
-date-released: "2026-12-05"
+version: "2.0.0"
+date-released: "2026-12-10"
 references:
   - type: article
     title: "Naming unrelated words predicts creativity"
@@ -52,3 +56,21 @@ references:
     journal: "Proceedings of the National Academy of Sciences"
     year: 2021
     doi: "10.1073/pnas.2022340118"
+  - type: article
+    title: "The Crowdless Future? Generative AI and Creative Problem-Solving"
+    authors:
+      - family-names: Boussioux
+        given-names: Léonard
+      - family-names: Lane
+        given-names: Jacqueline N.
+      - family-names: Zhang
+        given-names: Miaomiao
+      - family-names: Jacimovic
+        given-names: Vladimir
+      - family-names: Lakhani
+        given-names: Karim R.
+    journal: "Organization Science"
+    year: 2024
+    volume: 35
+    issue: 5
+    doi: "10.1287/orsc.2023.18430"
