@@ -2872,6 +2872,8 @@ window.addEventListener('resize', () => { if (!$('s2').hidden) drawHist(); if (!
 .bdc-btns:has([aria-pressed="true"]) .bdc-opt[aria-pressed="false"]{opacity:.55}
 .bdc-state{font-weight:700;color:#5a5a5a;text-align:center;margin:12px 0 0 !important;font-size:15.5px !important}
 .bdc-state.set{color:#00706d}
+.bdc-opt[data-share="no"][aria-pressed="true"]{background:#fff;border-color:#c8102e;color:#a50d26;box-shadow:0 0 0 4px rgba(200,16,46,.18)}
+.bdc-state.set.keep{color:#a50d26}
 .bdc-ok{display:flex;gap:12px;align-items:flex-start;font-weight:700;font-size:16.5px;line-height:1.4;margin:6px 0 4px;cursor:pointer}
 .bdc-ok input{width:24px;height:24px;flex:none;margin:0;accent-color:var(--teal,#00827f)}
 .bdc-err{color:#c8102e;font-weight:600;font-size:15.5px;min-height:1.3em;margin:6px 0 0}
@@ -2891,7 +2893,7 @@ window.addEventListener('resize', () => { if (!$('s2').hidden) drawHist(); if (!
   </div>
   <p class="bdc-state" id="bdcState" aria-live="polite">Choose one to go on.</p>
   <h3>The licence</h3>
-  <p>The Bot Detective is free for students and educators, for non-profit education and research.</p>
+  <p>The Bot Detective is free for students and educators, for non-profit education and research. The licences are CC BY-NC-SA 4.0 for the content and PolyForm Noncommercial 1.0.0 for the software.</p>
   <p>Commercial use needs permission. That includes paid training and workshops, and using the game to train or build a commercial AI product. Anything built from the game must be shared under the same licence, freely and with credit. The full licence is in the Credits.</p>
   <label class="bdc-ok"><input type="checkbox" id="bdcOk"><span>I understand and will use the game within its licence.</span></label>
   <div class="bdc-err" id="bdcErr" role="alert"></div>
@@ -2908,8 +2910,8 @@ window.addEventListener('resize', () => { if (!$('s2').hidden) drawHist(); if (!
   var opts = dlg.querySelectorAll('.bdc-opt'), state = document.getElementById('bdcState'), err = document.getElementById('bdcErr'), ok = document.getElementById('bdcOk');
   function paint() {
     opts.forEach(function (b) { b.setAttribute('aria-pressed', String(choice != null && (b.dataset.share === 'yes') === choice)); });
-    state.textContent = choice == null ? 'Choose one to go on.' : 'Your choice: ' + (choice ? 'contribute your game.' : 'keep it for yourself.') + ' Click the other button to change it, or this one again to clear it.';
-    state.classList.toggle('set', choice != null);
+    state.textContent = choice == null ? 'Choose one to go on.' : choice ? 'Your choice: contribute your game. Click the other button to change it, or this one again to clear it.' : 'Are you sure? Everything you provide is anonymous, and it helps to improve the game.';
+    state.classList.toggle('set', choice != null); state.classList.toggle('keep', choice === false);
   }
   opts.forEach(function (b) { b.addEventListener('click', function () {
     var pick = b.dataset.share === 'yes'; choice = choice === pick ? null : pick; err.textContent = ''; paint();
